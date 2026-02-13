@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Valentine's Gift ❤️</title>
+    <style>
+        body {
+            background: linear-gradient(to bottom right, #ffb6c1, #ff69b4);
+            font-family: 'Arial', sans-serif;
+            color: white;
+            text-align: center;
+            padding: 50px;
+        }
+        h1 {
+            font-size: 50px;
+            margin-bottom: 20px;
+        }
+        p {
+            font-size: 22px;
+            margin-bottom: 30px;
+        }
+        .button {
+            display: inline-block;
+            padding: 15px 30px;
+            background-color: #ff1493;
+            color: white;
+            text-decoration: none;
+            font-size: 22px;
+            border-radius: 15px;
+            transition: 0.3s;
+            cursor: pointer;
+        }
+        .button:hover {
+            background-color: #ff69b4;
+        }
+        .heart {
+            font-size: 70px;
+            animation: beat 1s infinite;
+        }
+        @keyframes beat {
+            0%,100%{transform: scale(1);}
+            50%{transform: scale(1.2);}
+        }
+        #messages {
+            display: none;
+            margin-top: 30px;
+        }
+        .message {
+            background: rgba(255,255,255,0.15);
+            padding: 25px;
+            border-radius: 15px;
+            margin-bottom: 25px;
+            text-align: left;
+            font-size: 20px;
+            line-height: 1.6;
+        }
+    </style>
+</head>
+<body>
+    <div id="home">
+        <div class="heart">❤️</div>
+        <h1>Happy Valentine Day Adrishhh!</h1>
+        <p>You have a special gift waiting for you 💌</p>
+        <div class="button" onclick="showMessages()">Click here for gift 🎁</div>
+    </div>
+
+    <div id="messages">
+        <h1>Your Messages</h1>
+        
+        <!-- Message 1 -->
+        <div class="message">
+            My dearest love, I cannot put into words how much you mean to me. Every time I see your smile, my heart leaps with joy and gratitude. You have this incredible way of filling every space with warmth, comfort, and endless love. I cherish the quiet moments we share, the laughter that echoes between us, and the simple glances that speak more than words ever could. You are my inspiration, my heart, and the reason I wake up every day with hope. No matter where life takes us, I promise to always hold you close, protect your happiness, and treasure every second I am lucky enough to spend with you. 💖
+        </div>
+        
+        <!-- Message 2 -->
+        <div class="message">
+            Sweetheart, from the moment you entered my life, everything changed in the most beautiful ways. Your laughter became the melody that brightens my darkest days, and your kindness fills my soul with peace I never knew existed. Every word you speak, every gentle touch, and every shared dream makes me fall deeper in love with you. I am endlessly grateful for your presence, for your unwavering support, and for the countless little things you do that make me feel cherished beyond measure. Being with you feels like a story written perfectly, where love, trust, and happiness are intertwined in the most magical way. 🌹
+        </div>
+        
+        <!-- Message 3 -->
+        <div class="message">
+            Darling, thinking of you fills me with a warmth that words can barely capture. You are my heartbeat, my confidant, and my greatest joy. Every moment spent with you feels like a precious gift, wrapped in laughter, affection, and unwavering devotion. I want to be there for you through every challenge, to celebrate every triumph, and to hold your hand as we create memories that last a lifetime. You have touched my heart in ways I never thought possible, and my love for you grows stronger every single day. I promise to love you with all that I am, to protect your heart, and to remind you always that you are my everything. ✨
+        </div>
+        
+    </div>
+
+    <script>
+        function showMessages() {
+            document.getElementById('home').style.display = 'none';
+            document.getElementById('messages').style.display = 'block';
+        }
+    </script>
+</body>
+</html>
